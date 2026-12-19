@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @CHCMATT
-- 👀 I’m interested in Javascript, HTML, CSS and more!
-- 🌱 I’m currently learning SQL, SASS and CSS.
+- 🧠 I’m proficient in SQL, HTML, JS, and CSS.
 - 📫 You can reach me by clicking any of the icons on my website (https://chcmatt.com) for your platform of choice.
 
 <!---
